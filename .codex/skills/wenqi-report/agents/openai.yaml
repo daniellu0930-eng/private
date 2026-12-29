@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wenqi 正式汇报"
+  short_description: "按汇报任务组织判断、依据与结果，遵循主导材料和 Wenqi 的语言风格"
+  default_prompt: "请使用 $wenqi-report，围绕本次汇报目的和主导材料组织正式终稿，保留关键判断与必要依据，遵循 Wenqi 的语言风格。"
+policy:
+  allow_implicit_invocation: true
